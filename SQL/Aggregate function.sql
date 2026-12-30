@@ -1,0 +1,10 @@
+create database fun;
+use fun;
+create table stud(id int,name varchar(50),reg_no int,age int);
+insert into stud values(1,"Harish",99,21),(2,"Suresh",84,22);
+select count(id) from stud;
+select sum(age) from stud;
+select count(*) from stud;
+select max(reg_no) from stud;
+select min(reg_no) from stud;
+select avg(reg_no) from stud;

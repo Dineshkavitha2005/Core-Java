@@ -1,0 +1,14 @@
+create database class;
+use class;
+create table var(id int,name varchar(50),reg_no int,age int);
+insert into var values(1,"Harish",99,21),(2,"Suresh",84,22);
+select age from var where age>21;
+select reg_no from var order by reg_no asc;
+select reg_no from var order by reg_no desc;
+select age from var group by age;
+select age,count(*) from var group by age;
+select distinct id from var;
+select age,count(*) from var group by age having count(*)>2;
+select * from var limit 1;
+select * from var limit 1 offset 1;
+select * from var;

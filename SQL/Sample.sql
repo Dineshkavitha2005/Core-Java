@@ -8,3 +8,5 @@ select * from student;
 show tables;
 desc student;
 select name,age from student;
+insert into student values(21,"Raj",20,65),(22,"Rajan",22,78);
+
